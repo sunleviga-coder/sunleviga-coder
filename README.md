@@ -23,32 +23,3 @@ I passionately bridge the gap between human language, computational logic, and A
 
 
 
-### 🎮 My First Python Script: The "Guess the Number" Mini-Game
-*Here is a simple, text-based script I wrote to practice logic flows, loops, and user input handling in Python. Feel free to copy and run it in your terminal!*
-
-```python
-import random
-
-def guess_the_number():
-    secret_number = random.randint(1, 100)
-    attempts = 0
-    print("🎮 Welcome to the Number Guessing Game!")
-    print("I'm thinking of a number between 1 and 100. Can you find it?")
-
-    while True:
-        try:
-            guess = int(input("🔢 Enter your guess: "))
-            attempts += 1
-            
-            if guess < secret_number:
-                print("📈 Too low! Try a higher number.")
-            elif guess > secret_number:
-                print("📉 Too high! Try a lower number.")
-            else:
-                print(f"🎉 Awesome! You guessed it in {attempts} attempts!")
-                break
-        except ValueError:
-            print("❌ Invalid input. Please enter a valid number.")
-
-if __name__ == "__main__":
-    guess_the_number()
